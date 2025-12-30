@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Responsive navbar</title>
+</head>
+<body class="bg-gray-50 pb-24 md:pb-0 font-sans">
+
+    <nav class="hidden md:flex items-center justify-between px-10 py-3 bg-[#1e5bff] text-white shadow-lg sticky top-0 z-50">
+        <div class="flex items-center">
+            <img src="logo-smekda.png" alt="Logo" class="h-14 w-auto object-contain">
+        </div>
+
+        <div class="flex gap-10 items-center font-semibold text-sm tracking-wide">
+            <a href="#Beranda" class="desktop-link relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:w-full">Beranda</a>
+            <a href="#Tentang" class="desktop-link relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-white transition-all">Tentang</a>
+            
+            <div class="relative py-1">
+                <button id="btn-akademik" class="desktop-link flex items-center gap-1 hover:text-blue-100 transition relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300">
+                    Akademik <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </button>
+                
+                <div id="menu-akademik" class="hidden absolute top-full left-0 mt-4 w-48 bg-white text-gray-800 rounded-md shadow-xl border border-gray-100 z-[60] overflow-hidden">
+                    <a href="#" class="block px-4 py-3 hover:bg-blue-50 hover:text-[#1e5bff] transition border-b border-gray-50">Kurikulum</a>
+                    <a href="#" class="block px-4 py-3 hover:bg-blue-50 hover:text-[#1e5bff] transition">Kesiswaan</a>
+                </div>
+            </div>
+
+            <a href="#" class="desktop-link relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-white after:transition-all after:duration-300 hover:after:w-full">Kontak</a>
+        </div>
+
+        <a href="#" class="flex items-center gap-2 border-[1.5px] border-white px-6 py-2 rounded-full font-bold text-sm hover:bg-white hover:text-[#1e5bff] transition-all duration-300">
+            <i class="fa-solid fa-table-columns"></i>
+            Dashboard
+        </a>
+    </nav>
+
+        <main id="Beranda" class="p-6">
+        <div class="max-d-md mx-auto bg-white p-6 rounded-xl shadow-md">
+            <h1 class="text-xl font-bold mb-4">selamat datang</h1>
+            <p class="text-gray-600">selamat datang di web sekolah smkn 2 purwakarta</p>
+        </div>
+        <div class="h-[150vh]"></div>
+    </main>
+    
+    <main id="Tentang" class="pt-10 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl font-extrabold text-gray-900 mb-4">Tentang Kami</h1>
+            <p class="text-[#1e5bff] font-bold uppercase tracking-widest text-sm italic">Smekda Ceria" (SMK Negeri 2 Purwakarta Cerdas, Inovatif, Antusias)."</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 items-center mb-20">
+            <div class="order-2 md:order-1">
+                <h2 class="text-2xl font-bold text-gray-800 mb-4 border-l-4 border-[#1e5bff] pl-4">Sejarah Singkat</h2>
+                <p class="text-gray-600 leading-relaxed text-justify mb-4">
+                    SMK Negeri 2 Purwakarta merupakan salah satu lembaga pendidikan yang menjadi salah satu aset Cabang Dinas Pendidikan Wilayah IV Provinsi Jawa Barat dalam peningkatan Sumber Daya Manusia (SDM). Kelangsungan proses serta kualitas pendidikan dalam rangka peningkatan SDM yang dimaksud, menuntut keutuhan dan kelengkapan lembaga dalam hal sarana prasarana, yang tentunya diharapkan sesuai dengan kebutuhan dunia kerja/industri dan kehidupan masyarakat yang semakin kompleks dan kompetitif akibat perkembangan serta kemajuan kearah globalisasi dan pasar bebas.
+                </p>
+                <div class="h-1 w-20 bg-[#1e5bff] rounded-full"></div>
+            </div>
+            <div class="order-1 md:order-2 group">
+                <img src="foto-sekolah.jpg" 
+                     alt="Gedung Sekolah" class="rounded-2xl shadow-xl w-full h-72 object-cover transition-transform duration-500 group-hover:scale-105">
+            </div>
+        </div>
+
+        <section class="mt-16 mb-20">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-[#1e5bff] text-white p-8 rounded-3xl shadow-xl transform transition-transform hover:scale-[1.02]">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="bg-white/20 p-3 rounded-2xl">
+                            <i class="fa-solid fa-eye text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Visi Kami</h3>
+                    </div>
+                    <p class="text-lg leading-relaxed opacity-90">
+                        "Menghasilkan Tamatan yang Berkarakter, Kompeten dan Berprestasi, DiTingkat Nasional."
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-md border-t-8 border-[#1e5bff]">
+                    <div class="flex items-center gap-4 mb-6 text-gray-800">
+                        <div class="bg-blue-50 p-3 rounded-2xl">
+                            <i class="fa-solid fa-list-check text-2xl text-[#1e5bff]"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold">Misi Kami</h3>
+                    </div>
+                    <ul class="space-y-4 text-gray-600">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Mendidik, membina dan memberdayakan Murid agar menjadi manusia Indonesia yang berakhlak mulia, berbudaya, mandiri, dan berdaya saing;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Menyelenggarakan program pendidikan yang berkualitas dan dinamis sesuai dengan perkembangan ilmu pengetahuan, teknologi dan  seni untuk meningkatkan kompetensi Murid;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Menggali dan mengembangkan potensi akademik dan non akademik Murid;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Mengembangkan dan meningkatkan Kompetensi serta Profesionalisme Tenaga Pendidikdan Tenaga Kependidikan yang disiplin, kreatif, inovatif dan kolaboratif;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Menyediakan dan mengembangkan sarana-prasarana yang representatif dan handal untuk mendukung pembelajaran yang kreatif, produktif dan inovatif</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Menciptakan suasana ”Sekolah Rumah Kedua”, ”Sekolah Ramah Anak” dan ”Anti Kekerasan” yang religius, kondusif, nyaman,dan berbudaya lingkungan;</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-green-500 mt-1"></i>
+                            <span>Mewujudkan SMK Negeri 2 Purwakarta sebagai Pusat Layanan Belajar dan Pemberdayaan bagi masyarakat Purwakarta,Jawa Barat dan sekitarnya;</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <nav id="mobile-nav" class="md:hidden fixed bottom-0 left-0 right-0 bg-[#1e5bff] text-white shadow-2xl z-50 transition-transform duration-300">
+    <div class="flex justify-around items-end pb-4 pt-2">
+        <a href="#Beranda" class="mobile-item flex flex-col items-center gap-1 w-full group">
+            <i class="fa-solid fa-house text-xl opacity-60 transition-all duration-300 group-[.active]:opacity-100 group-[.active]:-translate-y-1 group-[.active]:scale-125"></i>
+            <span class="text-[10px] opacity-60 group-[.active]:opacity-100 group-[.active]:font-bold text-center">BERANDA</span>
+        </a>
+        
+        <a href="#Tentang" class="mobile-item active flex flex-col items-center gap-1 w-full group">
+            <i class="fa-solid fa-circle-info text-xl opacity-60 transition-all duration-300 group-[.active]:opacity-100 group-[.active]:-translate-y-1 group-[.active]:scale-125"></i>
+            <span class="text-[10px] opacity-60 group-[.active]:opacity-100 group-[.active]:font-bold text-center">TENTANG</span>
+        </a>
+        
+        <a href="#" class="mobile-item flex flex-col items-center gap-1 w-full group">
+            <i class="fa-solid fa-book-open text-xl opacity-60 transition-all duration-300 group-[.active]:opacity-100 group-[.active]:-translate-y-1 group-[.active]:scale-125"></i>
+            <span class="text-[10px] opacity-60 group-[.active]:opacity-100 group-[.active]:font-bold text-center">AKADEMIK</span>
+        </a>
+        
+        <a href="#" class="mobile-item flex flex-col items-center gap-1 w-full group">
+            <i class="fa-solid fa-phone text-xl opacity-60 transition-all duration-300 group-[.active]:opacity-100 group-[.active]:-translate-y-1 group-[.active]:scale-125"></i>
+            <span class="text-[10px] opacity-60 group-[.active]:opacity-100 group-[.active]:font-bold text-center">KONTAK</span>
+        </a>
+    </div>
+</nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
